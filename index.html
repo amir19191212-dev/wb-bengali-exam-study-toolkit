@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WB Bengali Exam Study Toolkit</title>
+<meta name="description" content="Offline Bengali exam practice, flashcards, and revision timer for West Bengal students.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+<p class="eyebrow">Offline-first - no account - no tracking</p>
+<h1>WB Bengali Exam Study Toolkit</h1>
+<p>পশ্চিমবঙ্গের ছাত্রছাত্রীদের জন্য অফলাইন অনুশীলন: Bengali, English, maths, science, and general knowledge practice with flashcards and a revision timer.</p>
+<p class="maintainer">Created and maintained by Amir Hamza.</p>
+</header>
+<main>
+<section class="card" aria-labelledby="quiz-title">
+<h2 id="quiz-title">Practice quiz</h2>
+<label>Subject
+<select id="subject">
+<option value="all">All subjects</option>
+<option value="bengali">Bengali / বাংলা</option>
+<option value="english">English</option>
+<option value="maths">Maths</option>
+<option value="science">Science</option>
+<option value="gk">General knowledge</option>
+</select></label>
+<p id="quiz-progress" class="muted"></p>
+<h3 id="question"></h3>
+<div id="choices" class="choices"></div>
+<p id="feedback" role="status"></p>
+<div class="row"><button id="next-question">Next question</button><button id="reset-progress" class="secondary">Reset saved progress</button></div>
+<p id="score" class="score"></p>
+</section>
+<section class="card" aria-labelledby="flash-title">
+<h2 id="flash-title">Flashcards</h2>
+<div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flashcard, activate to flip"></div>
+<div class="row"><button id="flip-card">Flip card</button><button id="next-card" class="secondary">Next card</button></div>
+</section>
+<section class="card" aria-labelledby="timer-title">
+<h2 id="timer-title">Revision timer</h2>
+<p class="timer" id="timer">25:00</p>
+<label>Minutes <input id="minutes" type="number" min="1" max="180" value="25"></label>
+<div class="row"><button id="start-timer">Start</button><button id="pause-timer" class="secondary">Pause</button><button id="reset-timer" class="secondary">Reset</button></div>
+<p class="muted">Tip: study for 25 minutes, then take a 5 minute break.</p>
+</section>
+<section class="card">
+<h2>Your own questions</h2>
+<p>Teachers and students can add questions in <code>data/questions.json</code> using the same format, or edit the starter set in <code>app.js</code>. Progress is saved only in this browser with localStorage.</p>
+</section>
+</main>
+<footer>Open-source study help for West Bengal students. Check your board syllabus for the latest exam pattern.</footer>
+<script src="app.js"></script>
+</body>
+</html>
